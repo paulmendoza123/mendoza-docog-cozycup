@@ -47,9 +47,9 @@ Contact Us section of the website.
 <a href="https://web.facebook.com/LouielKiL">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30"/>
 </a> 
-•
+
 <a href="https://github.com/paulmendoza123">
-  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="30"/>
+  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/refs/heads/master/PNG/Black/Github_black.png" width="30"/>
 </a>
 </div>
 
@@ -62,10 +62,12 @@ Contact Us section of the website.
 <a href="https://web.facebook.com/kevin.docog/">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30"/>
 </a> 
-•
+
 <a href="https://github.com/Kevin-Docog">
-  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="30"/>
+  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/refs/heads/master/PNG/Black/Github_black.png" width="30"/>
 </a>
 </div>
 
 </div>
+
+
