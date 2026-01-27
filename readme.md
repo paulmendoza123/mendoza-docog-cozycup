@@ -36,9 +36,6 @@ Contact Us section of the website.
 
 ## About the Authors
 
-<div style="display:flex; gap:40px;">
-
-<div align="center">
 <img src="https://avatars.githubusercontent.com/u/141113797?v=4" width="150" style="border-radius: 50%;"/>
 
 **Name:** Paul Elbridge R. Mendoza  
@@ -47,13 +44,12 @@ Contact Us section of the website.
 <a href="https://web.facebook.com/LouielKiL">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30"/>
 </a> 
-
 <a href="https://github.com/paulmendoza123">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/refs/heads/master/PNG/Black/Github_black.png" width="30"/>
 </a>
-</div>
 
-<div align="center">
+---
+
 <img src="https://avatars.githubusercontent.com/u/206314679?v=4" width="150" style="border-radius: 50%;"/>
 
 **Name:** Kevin D. Docog  
@@ -62,12 +58,7 @@ Contact Us section of the website.
 <a href="https://web.facebook.com/kevin.docog/">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30"/>
 </a> 
-
 <a href="https://github.com/Kevin-Docog">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/refs/heads/master/PNG/Black/Github_black.png" width="30"/>
 </a>
-</div>
-
-</div>
-
 
