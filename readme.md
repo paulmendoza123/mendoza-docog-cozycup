@@ -36,8 +36,10 @@ Contact Us section of the website.
 
 ## About the Authors
 
-<div style="display:flex; gap:40px;"> <div align="center">
-<img src="https://avatars.githubusercontent.com/u/141113797?v=4" width="150" style="border-radius:50%;"/>
+<div style="display:flex; gap:40px;">
+
+<div align="center">
+<img src="https://avatars.githubusercontent.com/u/141113797?v=4" width="150" style="border-radius: 50%;"/>
 
 **Name:** Paul Elbridge R. Mendoza  
 **Email:** 202380107@psu.palawan.edu.ph
@@ -47,11 +49,11 @@ Contact Us section of the website.
 </a> 
 <a href="https://github.com/paulmendoza123">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="40"/>
-</a></div>
-
+</a>
+</div>
 
 <div align="center">
-<img src="https://avatars.githubusercontent.com/u/206314679?v=4" width="150" style="border-radius:50%;"/>
+<img src="https://avatars.githubusercontent.com/u/206314679?v=4" width="150" style="border-radius: 50%;"/>
 
 **Name:** Kevin D. Docog  
 **Email:** 202380106@psu.palawan.edu.ph
@@ -62,4 +64,6 @@ Contact Us section of the website.
 <a href="https://github.com/Kevin-Docog">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="40"/>
 </a>
-</div></div>
+</div>
+
+</div>
