@@ -11,9 +11,10 @@ body {
 }
 
 header {
-    background-color: #fff;
+    background-color: #c1c4a78e;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     padding: 20px;
+ 
 }
 
 nav {
@@ -44,12 +45,16 @@ nav a:hover {
 }
 
 .hero {
+    background: url('../img/coz.jpg') center center/cover no-repeat;
+    height: 90vh; /* adjust height as needed */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 150px 0;
-    background-image: url('hero-bg.jpg');
-    background-size: cover;
-    color: white;
+    color: #000000; /* white text for contrast */
 }
+
 
 .hero h1 {
     font-size: 36px;
@@ -78,6 +83,48 @@ nav a:hover {
     padding: 100px 0;
     text-align: center;
 }
+
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.menu-item {
+    width: 220px;
+    text-align: center;
+    background: #fff8f0; /* light background for contrast */
+    padding: 1rem;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.menu-item h3 {
+    margin: 0.5rem 0 0.3rem 0;
+}
+
+.menu-item p {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.menu-item span {
+    font-weight: bold;
+    color: #6f4e37; /* coffee brown */
+}
+
 
 .menu h2 {
     font-size: 30px;
